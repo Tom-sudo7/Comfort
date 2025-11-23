@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comfort</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .haut{
+            width: 100%;
+            height: 100px;
+            z-index: 35px;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        .logo{
+            width: 200px;
+            height: 120%;
+            position: relative;
+        }
+        h1{
+            display: inline-block;
+            font-family: Arial;
+            color: aquamarine;
+            position: relative;
+            left: 210%;
+            margin-left: 20px;
+            font-size: larger;
+        }
+        .baim{
+            width: 100%;
+            height: 700px;
+        }
+        .imageordi{
+            width: 55%;
+            height: 200px;
+        }
+        h2{
+            font-size: 60px;
+            font-family: Helvetica;
+            margin-left: 20px;
+            color: teal;
+            margin-bottom: 0;
+        }
+        #flex{
+            display: flex;
+        }
+        h3{
+            color: teal;
+            margin-left: 20px;
+            font-size: larger;
+        }
+        h4{
+            font-size: larger;
+            font-family: Helvetica;
+            margin-left: 200px;
+        }
+        h5{
+            font-size: larger;
+            font-family: Helvetica;
+            margin-left: 20px;
+            color: teal;
+        }
+        .foo{
+            width: 100%;
+            height: 200px;
+            background-color: antiquewhite;
+            position: relative;
+            top: 300px;
+        }
+        #fr{
+            font-size: 40px;
+        }
+        #en{
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="haut">
+            <img src="ChatGPT Image 7 nov. 2025, 22_01_52.png" class="logo">
+            <span>
+                <h1 id="acc">ACCUEIL</h1>
+                <h1 id="faq">FAQ</h1>
+                <h1 id="con">CONTACT</h1>
+            </span>
+        </div>
+    </header>
+    <nav>
+        <div id="flex">
+            <h2>Création de<br>site web en ligne !</h2>
+            <div class="imageordi">
+                <img src="Image.png" class="baim">
+            </div>
+        </div>
+        <h3>Découvrez comment <b>créer votre site web</b> tout en apprenant les<br>bases. Allez sur <a href="https://www.w3schools.com/html/default.asp">W3schools</a> pour apprendre !</h3>
+        <h4>OU</h4>
+        <h5>Envoyez un mail à l'e-mail : ali@francemel.fr</h5>
+    </nav>
+    <script>
+        var acc = document.getElementById('acc')
+        acc.addEventListener("click", () => {
+            acc.style.color = "blue";
+            faq.style.color = "aquamarine";
+            con.style.color = "aquamarine";
+        })
+        var faq = document.getElementById('faq')
+        faq.addEventListener("click", () => {
+            faq.style.color = "blue";
+            acc.style.color = "aquamarine";
+            con.style.color = "aquamarine";
+        })
+        var con = document.getElementById('con')
+        con.addEventListener("click", () => {
+            con.style.color = "blue";
+            faq.style.color = "aquamarine";
+            acc.style.color = "aquamarine";
+        })
+    </script>
+</body>
+</html>
